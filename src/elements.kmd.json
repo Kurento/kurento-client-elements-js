@@ -1,6 +1,6 @@
 {
   "name": "elements",
-  "version": "7.4.0",
+  "version": "7.5.0-dev",
   "kurentoVersion": "^7.1.0",
   "imports": [
     {
@@ -15,7 +15,7 @@
       "java": {
         "mavenGroupId": "org.kurento",
         "mavenArtifactId": "kms-api-elements",
-        "mavenVersion": "7.4.0"
+        "mavenVersion": "7.5.0-SNAPSHOT"
       }
     },
     "api": {
@@ -23,14 +23,14 @@
         "packageName": "org.kurento.client",
         "mavenGroupId": "org.kurento",
         "mavenArtifactId": "kurento-client",
-        "mavenVersion": "7.4.0"
+        "mavenVersion": "7.5.0-SNAPSHOT"
       },
       "js": {
         "nodeName": "kurento-client-elements",
         "npmDescription": "JavaScript Client API for Kurento Media Server",
         "npmGit": "https://github.com/Kurento/kurento-client-elements-js.git",
         "npmRepository": "https://github.com/Kurento/kurento.git",
-        "npmVersion": "7.4.0"
+        "npmVersion": "https://github.com/Kurento/kurento-client-elements-js.git"
       }
     },
     "implementation": {
